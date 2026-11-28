@@ -9,8 +9,10 @@ minecraft = "1.21.11"
 loader = "fabric"
 
 [configs]
-# Files under configs/ are installed only if the player does not have them yet;
-# the ones listed here always replace the player's copy.
+# Units under configs/ are a top-level folder ("jei/") or a file directly in it. They are installed
+# only if the player does not have them yet; "overwrite" ones always replace the player's copy and
+# "optional" ones are installed only if the player chooses them.
 overwrite = []
+optional = []
 
 # Mods hosted on Modrinth. Jars that are not on Modrinth are in local-mods/.
